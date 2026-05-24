@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>林予安 - AI 产品经理个人网站原型</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell" id="home">
+      <div class="grid-lines" aria-hidden="true"></div>
+      <header class="site-header">
+        <a class="brand" href="#home" aria-label="返回首页">Sanyao</a>
+        <button class="menu-button" type="button" aria-label="打开导航" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="#work">作品</a>
+          <button class="nav-about" type="button" aria-controls="aboutBadge" aria-expanded="false">关于我</button>
+          <a href="#capability">关于能力</a>
+          <a href="#writing">创作观点</a>
+          <button class="nav-contact open-contact" type="button" data-source="导航">联系我</button>
+        </nav>
+      </header>
+
+      <div class="about-badge" id="aboutBadge" aria-hidden="true">
+        <div class="badge-rig">
+          <div class="badge-cord" aria-hidden="true"></div>
+          <article class="work-badge" aria-label="林予安的工作牌">
+            <div class="badge-top">
+              <span>AI PM</span>
+              <strong>SANYAO</strong>
+            </div>
+            <div class="badge-photo">
+              <img src="./assets/avatar.png" alt="" />
+            </div>
+            <div class="badge-copy">
+              <span class="badge-label">About Me</span>
+              <h3>林予安</h3>
+              <p>把模型能力、用户流程和业务指标翻译成能上线的 AI 产品。</p>
+            </div>
+            <dl class="badge-facts">
+              <div>
+                <dt>Role</dt>
+                <dd>AI 产品经理</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>PRD / 原型 / 数据增长</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+
+      <main>
+        <section class="hero section-panel">
+          <div class="hero-copy">
+            <p class="eyebrow">AI Product Manager / Portfolio</p>
+            <h1>Hi，我是林予安 <span>👀</span></h1>
+            <h2>AI 产品经理</h2>
+            <p>把模型能力翻译成用户愿意每天使用的产品流程，擅长从 PRD、原型、数据和协作里推动 AI 产品落地。</p>
+            <ul class="hero-notes" aria-label="个人亮点">
+              <li>AI 产品策略 / 原型落地 / 数据增长</li>
+              <li>服务招聘方、合作方、创业团队和同行用户</li>
+              <li>目标：3 分钟内完成专业判断与联系转化</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="primary-button" href="#work">作品集</a>
+              <button class="text-link open-contact" type="button" data-source="首屏">联系我</button>
+            </div>
+          </div>
+
+          <div class="avatar-stage" aria-label="个人视觉形象">
+            <img class="avatar-image" src="./assets/avatar.png" alt="3D Q版个人头像" />
+            <div class="scroll-rail" aria-hidden="true"></div>
+            <div class="side-dots" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <dl class="hero-metrics" aria-label="关键指标">
+            <div>
+              <dt>18%+</dt>
+              <dd>首屏 CTA 目标点击率</dd>
+            </div>
+            <div>
+              <dt>35%+</dt>
+              <dd>案例详情目标查看率</dd>
+            </div>
+            <div>
+              <dt>120s</dt>
+              <dd>目标平均停留时长</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="about section-panel" id="about">
+          <div class="section-title">
+            <h2>A bout Me</h2>
+            <span>关于我</span>
+          </div>
+          <div class="about-copy">
+            <p>我关注 AI 能力如何进入真实业务流程，而不是停留在“生成一次漂亮答案”。这个个人网站面向招聘方、合作方和同行，帮助他们快速看到定位、案例、能力结构和联系方式。</p>
+            <h3>专业优势 🌟</h3>
+            <p>能够把用户场景、业务目标、模型能力、页面交互和上线指标放到同一条链路里设计。擅长通过 PRD 和高保真原型降低跨团队沟通成本。</p>
+            <h3>个人画像 😎</h3>
+            <p>偏理性但不无聊，喜欢把复杂需求拆成清楚的用户路径，也重视视觉表达和作品集的第一印象。</p>
+          </div>
+          <button class="primary-button open-contact" type="button" data-source="关于我">查看合作方式</button>
+        </section>
+
+        <section class="work section-panel" id="work">
+          <div class="section-title">
+            <h2>Selected Work</h2>
+            <span>代表作品</span>
+          </div>
+          <div class="filter-row" aria-label="案例筛选">
+            <button class="filter-chip active" type="button" data-filter="all">全部</button>
+            <button class="filter-chip" type="button" data-filter="ai">AI 产品</button>
+            <button class="filter-chip" type="button" data-filter="growth">增长</button>
+            <button class="filter-chip" type="button" data-filter="platform">工具平台</button>
+          </div>
+          <div class="case-grid" id="caseGrid"></div>
+          <div class="empty-state" id="caseEmpty" hidden>
+            <strong>暂无匹配案例</strong>
+            <span>试试其他分类，或直接联系我了解更多项目背景。</span>
+          </div>
+        </section>
+
+        <section class="capability section-panel" id="capability">
+          <div class="section-title">
+            <h2>Capability</h2>
+            <span>能力矩阵</span>
+          </div>
+          <div class="capability-grid">
+            <article>
+              <span>01</span>
+              <h3>产品策略</h3>
+              <p>机会评估、竞品拆解、MVP 范围、路线图和业务目标拆解。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>AI 应用落地</h3>
+              <p>Prompt、RAG、Agent、人机协同、结果确认和失败兜底。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>增长与数据</h3>
+              <p>指标拆解、漏斗分析、埋点、A/B 实验和用户反馈聚类。</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>协作推进</h3>
+              <p>PRD、原型、评审、排期、验收标准、上线复盘和迭代闭环。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="writing section-panel" id="writing">
+          <div class="section-title">
+            <h2>Writing</h2>
+            <span>方法论与观察</span>
+          </div>
+          <div class="tabs" role="tablist" aria-label="文章分类">
+            <button class="tab active" type="button" role="tab" aria-selected="true" data-topic="all">全部</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-topic="ai">AI 产品</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-topic="career">职业成长</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-topic="ops">增长运营</button>
+          </div>
+          <div class="article-list" id="articleList"></div>
+        </section>
+
+        <section class="contact section-panel" id="contact">
+          <div class="section-title contact-title">
+            <h2>Contact</h2>
+            <span>联系我</span>
+          </div>
+          <p>可聊岗位机会、AI 产品 0-1、增长诊断、原型评审和个人作品集优化。通常 24 小时内回复。</p>
+          <div class="contact-actions">
+            <button class="primary-button open-contact" type="button" data-source="联系区">发起沟通</button>
+            <a class="ghost-button" href="#work">回看作品</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" id="caseModal" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="caseTitle">
+        <button class="icon-button" type="button" aria-label="关闭案例详情" data-close="caseModal">×</button>
+        <div id="caseModalContent"></div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop" id="contactModal" aria-hidden="true">
+      <div class="modal contact-modal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+        <button class="icon-button" type="button" aria-label="关闭联系表单" data-close="contactModal">×</button>
+        <span class="modal-kicker">Let's Talk</span>
+        <h2 id="contactTitle">告诉我你想聊什么</h2>
+        <form id="contactForm" novalidate>
+          <label>
+            <span>称呼</span>
+            <input name="name" type="text" maxlength="20" placeholder="例如：陈女士" />
+            <small class="field-error"></small>
+          </label>
+          <label>
+            <span>联系方式</span>
+            <input name="contact" type="text" placeholder="邮箱 / 手机 / 微信" />
+            <small class="field-error"></small>
+          </label>
+          <label>
+            <span>联系目的</span>
+            <select name="purpose">
+              <option value="">请选择</option>
+              <option>招聘沟通</option>
+              <option>项目合作</option>
+              <option>作品集诊断</option>
+              <option>同行交流</option>
+            </select>
+            <small class="field-error"></small>
+          </label>
+          <label>
+            <span>补充说明</span>
+            <textarea name="message" maxlength="300" rows="4" placeholder="简单说说背景、时间或希望我先看的材料"></textarea>
+            <small class="field-error"></small>
+          </label>
+          <button class="primary-button full-width" type="submit">发送信息</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
